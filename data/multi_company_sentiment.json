@@ -1,0 +1,30 @@
+[
+    {
+        "symbol": "TCS",
+        "company": "Tata Consultancy Services",
+        "score": 80.0,
+        "sentiment": "Positive",
+        "total_articles": 5
+    },
+    {
+        "symbol": "RELIANCE",
+        "company": "Reliance Industries Limited",
+        "score": 66.67,
+        "sentiment": "Positive",
+        "total_articles": 3
+    },
+    {
+        "symbol": "INFOSYS",
+        "company": "Infosys Limited",
+        "score": 0.0,
+        "sentiment": "Neutral",
+        "total_articles": 1
+    },
+    {
+        "symbol": "WIPRO",
+        "company": "Wipro Limited",
+        "score": 0.0,
+        "sentiment": "Neutral",
+        "total_articles": 1
+    }
+]

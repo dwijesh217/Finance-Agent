@@ -1,0 +1,17 @@
+{
+    "company": "TCS",
+    "ticker": "TCS.NS",
+    "generated_at": "2026-12-08T21:47:56.180262",
+    "stock_information": {
+        "latest_closing_price": 2667.1,
+        "previous_closing_price": 2664.6,
+        "daily_change_percent": 0.09
+    },
+    "news_sentiment": [
+        {
+            "title": "Ramgarh College principal among two to secure patent for cyberattack prevention system",
+            "url": "https://timesofindia.indiatimes.com/city/ranchi/ramgarh-college-principal-among-two-to-secure-patent-for-cyberattack-prevention-system/articleshow/136338237.cms",
+            "sentiment_analysis": "**Sentiment:** Positive\n\n**Reason:** The article highlights a significant achievement—securing an international patent for an innovative cybersecurity system—which reflects well on the technical expertise of a TCS employee. \n\n**Business Impact:** This achievement demonstrates the high caliber of talent and innovation within TCS, specifically in emerging fields like artificial intelligence and blockchain. It enhances the company's reputation for cutting-edge technological solutions in e-commerce and cybersecurity, which can strengthen client trust and market positioning.\n\n**Summary:** Ramgarh College principal Bimal Kumar Mishra and TCS systems engineer Prafful Mishra have been granted a South African patent for a new cybersecurity system. The invention integrates artificial intelligence and blockchain technology to prevent cyberattacks in e-commerce. This collaborative achievement highlights advanced technical innovation involving a TCS engineer."
+        }
+    ]
+}

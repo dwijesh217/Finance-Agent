@@ -1,0 +1,58 @@
+{
+    "company": "Reliance Industries Limited",
+    "ticker": "RELIANCE.NS",
+    "generated_at": "2026-12-11T19:50:15",
+    "stock_information": {
+        "latest_close": 1284.7,
+        "previous_close": 1278.8,
+        "daily_change_percent": 0.46
+    },
+    "overall_sentiment": {
+        "company": "Reliance Industries Limited",
+        "total_articles": 3,
+        "positive_articles": 2,
+        "negative_articles": 0,
+        "neutral_articles": 1,
+        "sentiment_score": 66.67,
+        "overall_sentiment": "Positive"
+    },
+    "news_sentiment": [
+        {
+            "company": "Reliance Industries Limited",
+            "title": "Accenture and Jio Platforms join hands to build a $480 million AI business",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-and-jio-platforms-join-hands-to-build-a-480-million-ai-business/articleshow/136380092.cms",
+            "sentiment": "Positive",
+            "reason": "The partnership with Accenture to form a new company focused on autonomous operations opens up significant international growth opportunities for Jio Platforms.",
+            "business_impact": "Jio Platforms stands to benefit directly by expanding its enterprise service offerings globally and establishing a new revenue stream targeting international markets by mid-to-late 2027.",
+            "summary": "Accenture and Jio Platforms Limited have agreed to form a new company focused on providing global enterprises with autonomous operations. The joint venture, backed by a $480 million investment, plans to launch by mid-to-late 2027 by combining technology and industry expertise. It aims to primarily serve global enterprises seeking ready-made paths to autonomous operations."
+        },
+        {
+            "company": "Reliance Industries Limited",
+            "title": "Anant Ambani completes Govardhan Parikrama; Reliance announces ₹18 cr Braj initiative, ‘Anant bhoj’ for devotees",
+            "url": "https://www.livemint.com/companies/news/anant-ambani-completes-govardhan-parikrama-reliance-announces-18-cr-braj-initiative-anant-bhoj-for-devotees-11796059649016.html",
+            "sentiment": "Neutral",
+            "reason": "The article discusses personal religious activities of a company executive and a corporate social responsibility/philanthropic initiative in Braj, which do not have a direct material impact on the company's core financial performance or stock valuation.",
+            "business_impact": "The announcement of an ₹18 crore Braj initiative and 'Anant bhoj' reflects corporate social responsibility spending. While it may enhance brand image and goodwill for Reliance Industries Limited, the direct financial impact on the company's business operations is negligible.",
+            "summary": "Reliance Industries Executive Director Anant Ambani recently completed the Govardhan Parikrama on foot during a two-day visit to Mathura. During his trip, he assessed the infrastructure and facilities for devotees along the pilgrimage route. Additionally, Reliance announced an ₹18 crore initiative for Braj, which includes organizing 'Anant bhoj' to serve meals to devotees."
+        },
+        {
+            "company": "Reliance Industries Limited",
+            "title": "SC rejects I-T Department's appeal over tax assessments on Reliance firms",
+            "url": "https://www.business-standard.com/india-news/sc-rejects-i-t-department-s-appeal-over-tax-assessments-on-reliance-firms-126112301298_1.html",
+            "sentiment": "Positive",
+            "reason": "The Supreme Court rejected the Income Tax Department's appeal against a Bombay High Court ruling, effectively invalidating tax assessments against two companies that merged into Reliance Industries Limited, saving the company from potential tax liabilities.",
+            "business_impact": "This ruling provides legal clarity and relieves Reliance Industries Limited from disputed tax assessments associated with the dissolved merged entities, positively impacting the company's financial and legal standing.",
+            "summary": "The Supreme Court declined to interfere with a Bombay High Court ruling regarding tax assessments on two entities. These companies had previously ceased to exist following their merger with Reliance Industries Limited. Consequently, the apex court's decision upholds the invalidation of the disputed tax assessments."
+        }
+    ],
+    "stock_forecast": {
+        "model": "Random Forest",
+        "predicted_next_close": 1299.5,
+        "model_mae": 16.74,
+        "model_rmse": 22.51,
+        "baseline_mae": 13.81,
+        "baseline_rmse": 20.93,
+        "training_records": 388,
+        "testing_records": 98
+    }
+}

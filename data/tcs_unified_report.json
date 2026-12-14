@@ -1,0 +1,76 @@
+{
+    "company": "Tata Consultancy Services",
+    "ticker": "TCS.NS",
+    "generated_at": "2026-12-11T19:28:22",
+    "stock_information": {
+        "latest_close": 2646.6,
+        "previous_close": 2670.1,
+        "daily_change_percent": -0.88
+    },
+    "overall_sentiment": {
+        "company": "Tata Consultancy Services",
+        "total_articles": 5,
+        "positive_articles": 4,
+        "negative_articles": 0,
+        "neutral_articles": 1,
+        "sentiment_score": 80.0,
+        "overall_sentiment": "Positive"
+    },
+    "news_sentiment": [
+        {
+            "company": "Tata Consultancy Services",
+            "title": "India powers global medical AI innovation, but foreign firms reap IP gains",
+            "url": "https://www.business-standard.com/industry/news/india-medical-ai-innovation-patents-intellectual-property-ownership-gap-epo-study-126121000715_1.html",
+            "sentiment": "Positive",
+            "reason": "Tata Consultancy Services is explicitly highlighted as the leading domestic patent applicant in India for medical AI, showcasing its strong research and development capabilities in an emerging global sector.",
+            "business_impact": "Directly highlights TCS's innovation leadership in medical AI patenting, which strengthens its technological portfolio and market positioning, though broader industry challenges remain regarding domestic intellectual property retention in India.",
+            "summary": "India currently ranks 18th globally in medical AI patenting, highlighting a trend where foreign firms often capture the intellectual property gains from technologies developed locally. Within this landscape, Tata Consultancy Services (TCS) stands out by leading domestic patent applicants in the medical AI sector. Building greater technological ownership within India could potentially unlock increased domestic funding for such innovations."
+        },
+        {
+            "company": "Tata Consultancy Services",
+            "title": "Why is Tata Sons facing pressure to list?",
+            "url": "https://m.economictimes.com/news/company/corporate-trends/why-is-indias-tata-sons-facing-pressure-to-list-on-stock-markets-tata-ipo-noel-tata-chandrasekaran-problems-rbi-listing-rules-deadline/articleshow/136616949.cms",
+            "sentiment": "Neutral",
+            "reason": "The article discusses regulatory pressure on Tata Sons, the holding company, to list on the stock exchange and the internal resistance it faces from Tata Trusts chairman. While Tata Consultancy Services is mentioned as one of the group companies held by Tata Sons, the article does not detail any direct financial or operational impact on TCS itself.",
+            "business_impact": "There is no direct business impact on Tata Consultancy Services mentioned in the text, as the listing requirements and regulatory pressures apply directly to the holding company, Tata Sons, rather than the operating subsidiary TCS.",
+            "summary": "Tata Sons is preparing to inform the Indian central bank of its plans to go public within six months of shareholder approval to comply with regulatory requirements. This proposed listing faces internal resistance from Tata Trusts chairman Noel Tata. Tata Sons serves as the holding company for numerous group companies, including Tata Consultancy Services, Tata Motors, and Tata Steel."
+        },
+        {
+            "company": "Tata Consultancy Services",
+            "title": "TCS signs multi-year IT transformation deal with Belgium's Agfa-Gevaert",
+            "url": "https://www.business-standard.com/companies/news/tcs-agfa-gevaert-multi-year-global-it-transformation-ai-deal-126121000484_1.html",
+            "sentiment": "Positive",
+            "reason": "The article reports that TCS has secured a new multi-year IT transformation contract with Agfa-Gevaert Group, which directly involves expanding TCS's services and footprint.",
+            "business_impact": "Directly benefits TCS by driving revenue growth through a multi-year enterprise contract, enhancing its portfolio in cloud modernization, AI-led services, and digital workplace solutions across multiple global sites.",
+            "summary": "Tata Consultancy Services (TCS) has signed a multi-year IT transformation agreement with Belgium's Agfa-Gevaert Group. Under the partnership, TCS will modernize Agfa-Gevaert's cloud environments and enterprise applications. Additionally, TCS will deliver AI-led service desk and digital workplace services spanning over 85 sites."
+        },
+        {
+            "company": "Tata Consultancy Services",
+            "title": "TCS bags deal to modernise BIS portal",
+            "url": "https://www.thehindubusinessline.com/info-tech/tcs-bags-deal-to-modernise-bis-portal/article71794423.ece",
+            "sentiment": "Positive",
+            "reason": "Winning a significant deal to modernise the official digital portal of the Bureau of Indian Standards directly benefits TCS by securing a high-profile government contract and expanding its public sector portfolio.",
+            "business_impact": "The contract enables TCS to build an AI-powered, unified, secure, and scalable platform that consolidates critical regulatory and administrative functions, thereby strengthening its market position in large-scale digital transformation projects.",
+            "summary": "Tata Consultancy Services (TCS) has secured a deal to modernise the official centralised digital portal for the Bureau of Indian Standards. The company will build an AI-powered, unified, secure, and scalable platform. This platform will consolidate critical regulatory and administrative functions currently operating across multiple systems."
+        },
+        {
+            "company": "Tata Consultancy Services",
+            "title": "TCS becomes first systems integrator to partner with Mistral on crash AI",
+            "url": "https://www.business-standard.com/companies/news/tcs-becomes-first-systems-integrator-to-partner-with-mistral-on-crash-ai-126120801273_1.html",
+            "sentiment": "Positive",
+            "reason": "The article highlights TCS becoming the first systems integrator to partner with Mistral on crash AI, showcasing technological leadership and new capabilities for clients.",
+            "business_impact": "This partnership enables TCS to help automotive manufacturers accelerate engineering simulations, evaluate design alternatives, and reduce vehicle development time and effort, potentially attracting more automotive sector clients.",
+            "summary": "TCS has partnered with Mistral to become the first systems integrator working on crash AI. The collaboration is designed to help automotive manufacturers speed up engineering simulations and evaluate design alternatives. Ultimately, this aims to reduce the time and effort required in the vehicle development process."
+        }
+    ],
+    "stock_forecast": {
+        "model": "Random Forest",
+        "predicted_next_close": 2607.11,
+        "model_mae": 45.51,
+        "model_rmse": 59.69,
+        "baseline_mae": 36.07,
+        "baseline_rmse": 47.86,
+        "training_records": 388,
+        "testing_records": 98
+    }
+}

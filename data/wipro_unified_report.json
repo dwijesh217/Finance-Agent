@@ -1,0 +1,37 @@
+{
+    "company": "Wipro Limited",
+    "ticker": "WIPRO.NS",
+    "generated_at": "2026-12-11T19:49:45",
+    "stock_information": {
+        "latest_close": 197.74,
+        "previous_close": 200.03,
+        "daily_change_percent": -1.14
+    },
+    "overall_sentiment": {
+        "company": "Wipro Limited",
+        "total_articles": 1,
+        "positive_articles": 0,
+        "negative_articles": 0,
+        "neutral_articles": 1,
+        "sentiment_score": 0.0,
+        "overall_sentiment": "Neutral"
+    },
+    "news_sentiment": [
+        {
+            "company": "Wipro Limited",
+            "title": "Wipro shares jump 4% on partnership with BP, emerges top Nifty IT gainer",
+            "url": "https://www.business-standard.com/markets/news/wipro-share-price-jump-4-percent-on-partnership-with-bp-emerges-top-nifty-it-gainer-126112600489_1.html",
+            "sentiment_analysis": "Based on the provided news article about Wipro Limited, here is the analysis:\n\n**1. Sentiment:**\nPositive\n\n**2. Reason:**\nThe sentiment is positive because Wipro shares jumped 4% and it emerged as the top Nifty IT gainer following a partnership announcement with BP. Additionally, JM Financial noted that the company's deal pipeline remains healthy.\n\n**3. Business Impact:**\n*   **Direct Impact:** Wipro has secured a partnership with BP, which involves a new operating model expected to take effect in 2027. This collaboration strengthens its client portfolio and contributes to a healthy deal pipeline.\n*   **Indirect Impact:** The positive market reaction, reflected in the rise of its share price and its status as the top Nifty IT gainer, may enhance investor confidence and market perception. \n\n**4. Summary:**\nWipro shares jumped 4%, making it the top Nifty IT gainer following the announcement of a new partnership with BP. According to an exchange filing, the collaboration's new operating model is expected to take effect in 2027, subject to applicable conditions. Furthermore, JM Financial highlighted that the company continues to maintain a healthy deal pipeline."
+        }
+    ],
+    "stock_forecast": {
+        "model": "Random Forest",
+        "predicted_next_close": 198.31,
+        "model_mae": 4.36,
+        "model_rmse": 5.7,
+        "baseline_mae": 2.41,
+        "baseline_rmse": 3.06,
+        "training_records": 388,
+        "testing_records": 98
+    }
+}
